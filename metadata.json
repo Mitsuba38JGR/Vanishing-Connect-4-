@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Vanishing Connect 4",
+  "description": "A strategic variant of Connect 4 where matches trigger transformation and destruction mechanics. Features account system and CPU opponent.",
+  "requestFramePermissions": []
+}
